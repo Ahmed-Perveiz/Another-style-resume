@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+main,header{
+    text-align: center;
+    background-color: rgb(43, 43, 76);
+    color: white;
+    padding: 32px;
+}
+
+main h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 40px;
+    letter-spacing: 1px;
+}
+
+header p{
+
+    font-size: 16px;
+    position: absolute;
+    top: 81px;
+    right: 573px;
+    letter-spacing: 1px;
+    opacity: 0.9;
+
+
+}
+
+.pic img{
+     width: 119px; 
+    position: absolute;
+    top: 6px;
+    left: 16px;
+    border-radius: 4%;
+
+}
+
+.leftpanel{
+    width: 19%;
+    background-color: rgba(228, 226, 223, 0.82);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 20px;
+}
+
+.contact{
+
+    padding: 5px;
+
+}
+
+.contact h2{
+    margin-bottom: 10px;
+}
+.contact p{
+    line-height: 1.6;
+    margin: 11px 1px;
+
+}
+
+.skills{
+    padding: 5px;
+
+}
+
+.skills h2{
+  margin-bottom: 10px;
+}
+.skills ul li{
+    
+    line-height: 1.6;
+    margin: 11px 1px;
+}
+
+.language{
+    padding: 5px;
+}
+.language h2{
+    margin-bottom: 10px;
+}
+
+.language p{
+    line-height: 1.6;
+    margin: 11px 1px;
+}
+
+.resume{
+    display: flex;    
+}
+
+.rightpanel{
+    width: 69%;
+    padding: 18px 22px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: medium;
+    line-height: 1.6;
+
+
+
+}
+
+
+.foot{
+    text-align: center;
+}
